@@ -49,9 +49,7 @@ Our rules cover three stages of this chain: the delivery archive, the LNK downlo
 | [SUSP_LNK_File_PS1_Command_Dec24_1](https://valhalla.nextron-systems.com/info/rule/SUSP_LNK_File_PS1_Command_Dec24_1) | LNK downloader |
 | [SUSP_LNK_Conhost_May24_1](https://valhalla.nextron-systems.com/info/rule/SUSP_LNK_Conhost_May24_1) | LNK downloader |
 | [SUSP_LNK_PowerShell_Jun23](https://valhalla.nextron-systems.com/info/rule/SUSP_LNK_PowerShell_Jun23) | LNK downloader |
-| [SUSP_Cloaked_RAR_Archive](https://valhalla.nextron-systems.com/info/rule/SUSP_Cloaked_RAR_Archive) | Delivery archive |
 | [SUSP_Tiny_RAR_Mar21_1](https://valhalla.nextron-systems.com/info/rule/SUSP_Tiny_RAR_Mar21_1) | Delivery archive |
-| [SUSP_Encrypted_RAR_Sep24](https://valhalla.nextron-systems.com/info/rule/SUSP_Encrypted_RAR_Sep24) | Delivery archive |
 | [MAL_Shellcode_Loader_Jan26_1](https://valhalla.nextron-systems.com/info/rule/MAL_Shellcode_Loader_Jan26_1) | Loader |
 | [SUSP_Stack_String_Jan26](https://valhalla.nextron-systems.com/info/rule/SUSP_Stack_String_Jan26) | Loader |
 | [SUSP_DLL_Single_Export_Base64_Jul23](https://valhalla.nextron-systems.com/info/rule/SUSP_DLL_Single_Export_Base64_Jul23) | Loader |
